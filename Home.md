@@ -4,7 +4,7 @@ What are Citadels...
 
 # Known Citadels #
 
-| First Header  | Second Header |
+| Citadel  | Second Header |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+|   [Bitcoin Beach](https://twitter.com/bitcoinbeach?lang=de)  |
 | Content Cell  | Content Cell  |
