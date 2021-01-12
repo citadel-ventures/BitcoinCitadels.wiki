@@ -9,6 +9,8 @@ What are Citadels...
 |   [Bitcoin Beach](https://twitter.com/bitcoinbeach?lang=de)  | El Salvador | | | Operational |
 | [Crypto Cruise Ship](https://oceanbuilders.com/cruiseship/) - MS Satoshi | Panama  | BTC, USD | | Sold/Moving in |
 | [Próspera](https://prospera.hn/) | Honduras | | | Concept |
+| [Panama Incubator](https://ocean.builders/incubator/) | Panama | USD | | Application Process |
+| [Blue Frontiers](https://www.blue-frontiers.com/en/) | French Polynesia | | Concept |
 
 
 # Relevant Resources #
