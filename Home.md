@@ -16,3 +16,6 @@ What are Citadels...
 # Relevant Resources #
 * https://www.freeprivatecities.com/en/newsletter-13-may-2020/
 
+# Random Related Articles
+* https://www.forbes.com/sites/geoffreymorrison/2021/02/22/croatia-opens-its-doors-to-digital-nomads/?sh=35382668198c
+
